@@ -1,0 +1,4 @@
+V11-Pro is a self-evolving language model project focused on byte-level training,
+mutation-aware scaling, and practical experimentation. This sample corpus exists
+so the repository can run end-to-end without external datasets while the core
+training and evolution loops are still being validated.

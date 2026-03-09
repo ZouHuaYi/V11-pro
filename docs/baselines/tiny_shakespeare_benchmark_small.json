@@ -1,0 +1,36 @@
+{
+  "corpus": {
+    "name": "tiny_shakespeare",
+    "characters": 1115394,
+    "bytes": 1115394,
+    "lines": 40001
+  },
+  "dna": {
+    "embed_dim": 128,
+    "layers": 4,
+    "heads": 4,
+    "context": 64,
+    "ff_multiplier": 4,
+    "dropout": 0.1,
+    "mutation_rate": 0.15,
+    "vocab_size": 256
+  },
+  "training": {
+    "batch_size": 8,
+    "stride": 64,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.01,
+    "train_steps": 32,
+    "seed": 7
+  },
+  "metrics": {
+    "train_loss": 4.170275069773197,
+    "eval_loss": 3.6466358304023743,
+    "perplexity": 38.345448224439664,
+    "train_steps": 32,
+    "eval_steps": 8
+  },
+  "model": {
+    "parameters": 867072
+  }
+}

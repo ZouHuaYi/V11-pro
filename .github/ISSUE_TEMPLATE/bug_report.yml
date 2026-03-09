@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a reproducible problem in training, evolution, inference, or tooling.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please keep the report focused and reproducible.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect instead?
+      placeholder: A short description of the issue and the expected behavior.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - data
+        - model
+        - training
+        - evolution
+        - evaluation
+        - inference
+        - docs
+        - tooling
+        - CI
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: List the minimal steps needed to reproduce the issue.
+      placeholder: |
+        1. Install dependencies with ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or traceback
+      description: Paste the relevant error output or traceback.
+      render: shell
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Python version, OS, CUDA availability, and any relevant package versions.
+      placeholder: |
+        OS:
+        Python:
+        Torch:
+        CUDA:
+    validations:
+      required: true

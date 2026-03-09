@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+    <rect width="960" height="360" fill="#f8fafc"/>
+    <text x="24" y="24" font-size="18" font-family="Arial, sans-serif" fill="#0f172a">V11-Pro Evolution Matrix</text>
+    <text x="24" y="44" font-size="12" font-family="Arial, sans-serif" fill="#334155">Green: final fitness, Blue: final perplexity</text>
+    <line x1="48" y1="312" x2="912" y2="312" stroke="#94a3b8"/>
+    
+            <g>
+              <rect x="48.0" y="293.6" width="69.1" height="18.4" fill="#0f766e"/>
+              <rect x="134.4" y="78.8" width="69.1" height="233.2" fill="#2563eb"/>
+              <text x="48.0" y="344" font-size="11" font-family="Arial, sans-serif" fill="#111827">baseline</text>
+            </g>
+            
+            <g>
+              <rect x="264.0" y="293.4" width="69.1" height="18.6" fill="#0f766e"/>
+              <rect x="350.4" y="72.3" width="69.1" height="239.7" fill="#2563eb"/>
+              <text x="264.0" y="344" font-size="11" font-family="Arial, sans-serif" fill="#111827">size_aware</text>
+            </g>
+            
+            <g>
+              <rect x="480.0" y="293.0" width="69.1" height="19.0" fill="#0f766e"/>
+              <rect x="566.4" y="48.0" width="69.1" height="264.0" fill="#2563eb"/>
+              <text x="480.0" y="344" font-size="11" font-family="Arial, sans-serif" fill="#111827">conservative</text>
+            </g>
+            
+            <g>
+              <rect x="696.0" y="294.2" width="69.1" height="17.8" fill="#0f766e"/>
+              <rect x="782.4" y="106.8" width="69.1" height="205.2" fill="#2563eb"/>
+              <text x="696.0" y="344" font-size="11" font-family="Arial, sans-serif" fill="#111827">exploratory</text>
+            </g>
+            
+    </svg>

@@ -1,0 +1,540 @@
+[
+  {
+    "generation": 0,
+    "stage": "baseline",
+    "dna": {
+      "embed_dim": 128,
+      "layers": 4,
+      "heads": 4,
+      "context": 64,
+      "ff_multiplier": 4,
+      "dropout": 0.1,
+      "mutation_rate": 0.2,
+      "vocab_size": 256,
+      "min_layers": 2,
+      "max_layers": 12,
+      "min_embed_dim": 64,
+      "max_embed_dim": 512,
+      "min_heads": 1,
+      "max_heads": 8,
+      "expansion_step": 32
+    },
+    "train": {
+      "loss": 5.619387865066528,
+      "steps": 2
+    },
+    "eval": {
+      "loss": 5.297840118408203,
+      "steps": 1
+    },
+    "perplexity": 199.90457314498906,
+    "fitness": {
+      "score": 5.341193718408203,
+      "eval_loss": 5.297840118408203,
+      "train_loss": 5.619387865066528,
+      "parameter_count": 867072.0,
+      "size_cost": 0.0433536,
+      "instability_cost": 0.0,
+      "generalization_gap": 0.0
+    },
+    "model": {
+      "parameters": 867072
+    },
+    "selection": {
+      "accepted": true,
+      "rollback": false,
+      "baseline_fitness": {
+        "score": 5.341193718408203,
+        "eval_loss": 5.297840118408203,
+        "train_loss": 5.619387865066528,
+        "parameter_count": 867072.0,
+        "size_cost": 0.0433536,
+        "instability_cost": 0.0,
+        "generalization_gap": 0.0
+      },
+      "best_candidate": {
+        "candidate_index": 3,
+        "dna": {
+          "embed_dim": 160,
+          "layers": 5,
+          "heads": 4,
+          "context": 64,
+          "ff_multiplier": 4,
+          "dropout": 0.1,
+          "mutation_rate": 0.2,
+          "vocab_size": 256,
+          "min_layers": 2,
+          "max_layers": 12,
+          "min_embed_dim": 64,
+          "max_embed_dim": 512,
+          "min_heads": 1,
+          "max_heads": 8,
+          "expansion_step": 32
+        },
+        "fitness": {
+          "score": 4.902945052856445,
+          "eval_loss": 4.821001052856445,
+          "train_loss": 5.272119998931885,
+          "parameter_count": 1638880.0,
+          "size_cost": 0.081944,
+          "instability_cost": 0.0,
+          "generalization_gap": 0.0
+        },
+        "eval": {
+          "loss": 4.821001052856445,
+          "steps": 1
+        },
+        "train": {
+          "loss": 5.272119998931885,
+          "steps": 2
+        },
+        "perplexity": 124.08924852191146
+      },
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "dna": {
+            "embed_dim": 128,
+            "layers": 5,
+            "heads": 4,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 4.926251132495117,
+            "eval_loss": 4.872983932495117,
+            "train_loss": 5.102881669998169,
+            "parameter_count": 1065344.0,
+            "size_cost": 0.05326720000000001,
+            "instability_cost": 0.0,
+            "generalization_gap": 0.0
+          },
+          "eval": {
+            "loss": 4.872983932495117,
+            "steps": 1
+          },
+          "train": {
+            "loss": 5.102881669998169,
+            "steps": 2
+          },
+          "perplexity": 130.71036647183445
+        },
+        {
+          "candidate_index": 1,
+          "dna": {
+            "embed_dim": 128,
+            "layers": 3,
+            "heads": 4,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 5.169509297790527,
+            "eval_loss": 5.136069297790527,
+            "train_loss": 5.261486053466797,
+            "parameter_count": 668800.0,
+            "size_cost": 0.03344,
+            "instability_cost": 0.0,
+            "generalization_gap": 0.0
+          },
+          "eval": {
+            "loss": 5.136069297790527,
+            "steps": 1
+          },
+          "train": {
+            "loss": 5.261486053466797,
+            "steps": 2
+          },
+          "perplexity": 170.04605256247916
+        },
+        {
+          "candidate_index": 2,
+          "dna": {
+            "embed_dim": 160,
+            "layers": 4,
+            "heads": 4,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 4.941356499176026,
+            "eval_loss": 4.874876499176025,
+            "train_loss": 5.166336297988892,
+            "parameter_count": 1329600.0,
+            "size_cost": 0.06648,
+            "instability_cost": 0.0,
+            "generalization_gap": 0.0
+          },
+          "eval": {
+            "loss": 4.874876499176025,
+            "steps": 1
+          },
+          "train": {
+            "loss": 5.166336297988892,
+            "steps": 2
+          },
+          "perplexity": 130.95797879377517
+        },
+        {
+          "candidate_index": 3,
+          "dna": {
+            "embed_dim": 160,
+            "layers": 5,
+            "heads": 4,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 4.902945052856445,
+            "eval_loss": 4.821001052856445,
+            "train_loss": 5.272119998931885,
+            "parameter_count": 1638880.0,
+            "size_cost": 0.081944,
+            "instability_cost": 0.0,
+            "generalization_gap": 0.0
+          },
+          "eval": {
+            "loss": 4.821001052856445,
+            "steps": 1
+          },
+          "train": {
+            "loss": 5.272119998931885,
+            "steps": 2
+          },
+          "perplexity": 124.08924852191146
+        }
+      ],
+      "reason": "candidate_improved_fitness"
+    }
+  },
+  {
+    "generation": 1,
+    "stage": "baseline",
+    "dna": {
+      "embed_dim": 160,
+      "layers": 5,
+      "heads": 4,
+      "context": 64,
+      "ff_multiplier": 4,
+      "dropout": 0.1,
+      "mutation_rate": 0.2,
+      "vocab_size": 256,
+      "min_layers": 2,
+      "max_layers": 12,
+      "min_embed_dim": 64,
+      "max_embed_dim": 512,
+      "min_heads": 1,
+      "max_heads": 8,
+      "expansion_step": 32
+    },
+    "train": {
+      "loss": 4.411962509155273,
+      "steps": 2
+    },
+    "eval": {
+      "loss": 4.27059268951416,
+      "steps": 1
+    },
+    "perplexity": 71.56403830725934,
+    "fitness": {
+      "score": 4.35253668951416,
+      "eval_loss": 4.27059268951416,
+      "train_loss": 4.411962509155273,
+      "parameter_count": 1638880.0,
+      "size_cost": 0.081944,
+      "instability_cost": 0.0,
+      "generalization_gap": 0.0
+    },
+    "model": {
+      "parameters": 1638880
+    },
+    "selection": {
+      "accepted": true,
+      "rollback": false,
+      "baseline_fitness": {
+        "score": 4.35253668951416,
+        "eval_loss": 4.27059268951416,
+        "train_loss": 4.411962509155273,
+        "parameter_count": 1638880.0,
+        "size_cost": 0.081944,
+        "instability_cost": 0.0,
+        "generalization_gap": 0.0
+      },
+      "best_candidate": {
+        "candidate_index": 0,
+        "dna": {
+          "embed_dim": 192,
+          "layers": 5,
+          "heads": 4,
+          "context": 64,
+          "ff_multiplier": 4,
+          "dropout": 0.1,
+          "mutation_rate": 0.2,
+          "vocab_size": 256,
+          "min_layers": 2,
+          "max_layers": 12,
+          "min_embed_dim": 64,
+          "max_embed_dim": 512,
+          "min_heads": 1,
+          "max_heads": 8,
+          "expansion_step": 32
+        },
+        "fitness": {
+          "score": 3.9902384442565917,
+          "eval_loss": 3.873473644256592,
+          "train_loss": 3.988945484161377,
+          "parameter_count": 2335296.0,
+          "size_cost": 0.1167648,
+          "instability_cost": 0.0,
+          "generalization_gap": 0.0
+        },
+        "eval": {
+          "loss": 3.873473644256592,
+          "steps": 1
+        },
+        "train": {
+          "loss": 3.988945484161377,
+          "steps": 2
+        },
+        "perplexity": 48.10921045138983
+      },
+      "candidates": [
+        {
+          "candidate_index": 0,
+          "dna": {
+            "embed_dim": 192,
+            "layers": 5,
+            "heads": 4,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 3.9902384442565917,
+            "eval_loss": 3.873473644256592,
+            "train_loss": 3.988945484161377,
+            "parameter_count": 2335296.0,
+            "size_cost": 0.1167648,
+            "instability_cost": 0.0,
+            "generalization_gap": 0.0
+          },
+          "eval": {
+            "loss": 3.873473644256592,
+            "steps": 1
+          },
+          "train": {
+            "loss": 3.988945484161377,
+            "steps": 2
+          },
+          "perplexity": 48.10921045138983
+        },
+        {
+          "candidate_index": 1,
+          "dna": {
+            "embed_dim": 160,
+            "layers": 5,
+            "heads": 5,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 4.032558964962005,
+            "eval_loss": 3.9394357204437256,
+            "train_loss": 3.8276432752609253,
+            "parameter_count": 1638880.0,
+            "size_cost": 0.081944,
+            "instability_cost": 0.01117924451828003,
+            "generalization_gap": 0.11179244518280029
+          },
+          "eval": {
+            "loss": 3.9394357204437256,
+            "steps": 1
+          },
+          "train": {
+            "loss": 3.8276432752609253,
+            "steps": 2
+          },
+          "perplexity": 51.38959501959613
+        },
+        {
+          "candidate_index": 2,
+          "dna": {
+            "embed_dim": 128,
+            "layers": 5,
+            "heads": 4,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 4.414225537783813,
+            "eval_loss": 4.360892295837402,
+            "train_loss": 4.360231876373291,
+            "parameter_count": 1065344.0,
+            "size_cost": 0.05326720000000001,
+            "instability_cost": 6.604194641113281e-05,
+            "generalization_gap": 0.0006604194641113281
+          },
+          "eval": {
+            "loss": 4.360892295837402,
+            "steps": 1
+          },
+          "train": {
+            "loss": 4.360231876373291,
+            "steps": 2
+          },
+          "perplexity": 78.32699410149199
+        },
+        {
+          "candidate_index": 3,
+          "dna": {
+            "embed_dim": 160,
+            "layers": 6,
+            "heads": 4,
+            "context": 64,
+            "ff_multiplier": 4,
+            "dropout": 0.1,
+            "mutation_rate": 0.2,
+            "vocab_size": 256,
+            "min_layers": 2,
+            "max_layers": 12,
+            "min_embed_dim": 64,
+            "max_embed_dim": 512,
+            "min_heads": 1,
+            "max_heads": 8,
+            "expansion_step": 32
+          },
+          "fitness": {
+            "score": 4.017890182502747,
+            "eval_loss": 3.9108386039733887,
+            "train_loss": 3.8144028186798096,
+            "parameter_count": 1948160.0,
+            "size_cost": 0.097408,
+            "instability_cost": 0.009643578529357912,
+            "generalization_gap": 0.0964357852935791
+          },
+          "eval": {
+            "loss": 3.9108386039733887,
+            "steps": 1
+          },
+          "train": {
+            "loss": 3.8144028186798096,
+            "steps": 2
+          },
+          "perplexity": 49.94081498359066
+        }
+      ],
+      "reason": "candidate_improved_fitness"
+    }
+  },
+  {
+    "generation": 2,
+    "stage": "baseline",
+    "dna": {
+      "embed_dim": 192,
+      "layers": 5,
+      "heads": 4,
+      "context": 64,
+      "ff_multiplier": 4,
+      "dropout": 0.1,
+      "mutation_rate": 0.2,
+      "vocab_size": 256,
+      "min_layers": 2,
+      "max_layers": 12,
+      "min_embed_dim": 64,
+      "max_embed_dim": 512,
+      "min_heads": 1,
+      "max_heads": 8,
+      "expansion_step": 32
+    },
+    "train": {
+      "loss": 3.279242157936096,
+      "steps": 2
+    },
+    "eval": {
+      "loss": 3.6307246685028076,
+      "steps": 1
+    },
+    "perplexity": 37.74015581226675,
+    "fitness": {
+      "score": 3.7826377195594785,
+      "eval_loss": 3.6307246685028076,
+      "train_loss": 3.279242157936096,
+      "parameter_count": 2335296.0,
+      "size_cost": 0.1167648,
+      "instability_cost": 0.035148251056671145,
+      "generalization_gap": 0.3514825105667114
+    },
+    "model": {
+      "parameters": 2335296
+    }
+  }
+]

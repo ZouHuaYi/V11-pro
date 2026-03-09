@@ -1,0 +1,10 @@
+experiment,run_name,is_control,changed_knob,final_fitness,final_perplexity,final_parameter_count,fitness_delta_vs_control,perplexity_delta_vs_control,parameter_delta_vs_control
+candidate_count,candidate_count_control,True,none,3.9588510496295166,50.22253608360073,1263616,0.0,0.0,0
+candidate_count,candidate_count_low,False,candidate_count,3.8390802102012636,43.94433408047519,1329600,-0.11977083942825306,-6.278202003125543,65984
+candidate_count,candidate_count_high,False,candidate_count,3.8222924396492006,43.13039060717809,1638880,-0.136558609980316,-7.092145476422637,375264
+size_penalty,size_penalty_control,True,none,3.964349697319336,50.64433291484753,1263616,0.0,0.0,0
+size_penalty,size_penalty_low,False,size_penalty,4.00320292935257,52.19199409966645,1638880,0.038853232033233986,1.5476611848189208,375264
+size_penalty,size_penalty_high,False,size_penalty,3.7826377195594785,37.74015581226675,2335296,-0.18171197775985748,-12.904177102580782,1071680
+min_improvement,min_improvement_control,True,none,4.120271824089356,58.417388960384066,1263616,0.0,0.0,0
+min_improvement,min_improvement_zero,False,min_improvement,3.998779572394562,51.617746493070676,1948160,-0.12149225169479383,-6.79964246731339,684544
+min_improvement,min_improvement_high,False,min_improvement,4.10799573231018,58.5305363461761,1065344,-0.012276091779175324,0.11314738579203265,-198272

@@ -1,0 +1,35 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="960"
+    height="660"
+    viewBox="0 0 960 660">
+    <rect width="960" height="660" fill="#f8fafc"/>
+    <text x="24" y="24" font-size="18" font-family="Arial, sans-serif" fill="#0f172a">
+      V11-Pro Evolution Trajectory
+    </text>
+    
+            <g transform="translate(0,0)">
+              <rect x="0" y="0" width="960" height="220" fill="white" stroke="#d4d4d8"/>
+              <text x="24" y="28" font-size="16" font-family="Arial, sans-serif" fill="#111827">Fitness</text>
+              <line x1="36" y1="184" x2="936" y2="184" stroke="#a1a1aa"/>
+              <line x1="36" y1="36" x2="36" y2="184" stroke="#a1a1aa"/>
+              <polyline fill="none" stroke="#0f766e" stroke-width="3" points="36.0,36.0 480.0,131.4 924.0,184.0"/>
+            </g>
+            
+            <g transform="translate(0,220)">
+              <rect x="0" y="0" width="960" height="220" fill="white" stroke="#d4d4d8"/>
+              <text x="24" y="28" font-size="16" font-family="Arial, sans-serif" fill="#111827">Perplexity</text>
+              <line x1="36" y1="184" x2="936" y2="184" stroke="#a1a1aa"/>
+              <line x1="36" y1="36" x2="36" y2="184" stroke="#a1a1aa"/>
+              <polyline fill="none" stroke="#2563eb" stroke-width="3" points="36.0,36.0 480.0,150.2 924.0,184.0"/>
+            </g>
+            
+            <g transform="translate(0,440)">
+              <rect x="0" y="0" width="960" height="220" fill="white" stroke="#d4d4d8"/>
+              <text x="24" y="28" font-size="16" font-family="Arial, sans-serif" fill="#111827">Parameters</text>
+              <line x1="36" y1="184" x2="936" y2="184" stroke="#a1a1aa"/>
+              <line x1="36" y1="36" x2="36" y2="184" stroke="#a1a1aa"/>
+              <polyline fill="none" stroke="#b45309" stroke-width="3" points="36.0,184.0 480.0,110.0 924.0,36.0"/>
+            </g>
+            
+    </svg>

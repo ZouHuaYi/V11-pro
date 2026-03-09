@@ -1,0 +1,7 @@
+{
+  "runs": 4,
+  "best_final_fitness_run": "exploratory",
+  "best_final_fitness": 3.8429631255615235,
+  "best_final_perplexity_run": "exploratory",
+  "best_final_perplexity": 44.19656958334495
+}

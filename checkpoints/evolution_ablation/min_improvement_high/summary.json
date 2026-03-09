@@ -1,0 +1,17 @@
+{
+  "generations": 3,
+  "accepted_generations": 2,
+  "rollback_generations": 0,
+  "initial_fitness": 5.382806127347412,
+  "final_fitness": 4.10799573231018,
+  "best_generation": 2,
+  "best_fitness": 4.10799573231018,
+  "initial_perplexity": 213.89060384869333,
+  "final_perplexity": 58.5305363461761,
+  "final_parameter_count": 1065344,
+  "final_dna": {
+    "layers": 5,
+    "embed_dim": 128,
+    "heads": 2
+  }
+}

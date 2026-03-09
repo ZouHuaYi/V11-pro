@@ -1,0 +1,7 @@
+embed_dim: 256
+layers: 6
+heads: 8
+ff_multiplier: 4
+dropout: 0.1
+context: 128
+vocab_size: 256

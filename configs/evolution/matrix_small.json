@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "name": "baseline"
+    },
+    {
+      "name": "size_aware",
+      "evolution": {
+        "size_penalty": 0.05,
+        "min_improvement": 0.01
+      }
+    },
+    {
+      "name": "conservative",
+      "evolution": {
+        "candidate_count": 3,
+        "candidate_train_steps": 4,
+        "min_improvement": 0.03
+      }
+    },
+    {
+      "name": "exploratory",
+      "evolution": {
+        "candidate_count": 5,
+        "candidate_train_steps": 8,
+        "size_penalty": 0.01,
+        "instability_penalty": 0.15
+      }
+    }
+  ]
+}

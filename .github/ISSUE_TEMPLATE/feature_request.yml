@@ -1,0 +1,37 @@
+name: Feature request
+description: Propose a concrete improvement to the evolution engine, model stack, or developer workflow.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please frame requests in terms of user value, system impact, and verification.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What limitation are you hitting, or what opportunity should V11-Pro address?
+      placeholder: The current implementation cannot...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the solution you want to see.
+      placeholder: Add a new mutation policy that...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: List any alternatives, workarounds, or related prior art.
+  - type: textarea
+    id: verification
+    attributes:
+      label: How should this be validated?
+      description: Explain how maintainers can verify the change.
+      placeholder: A good implementation would be considered complete when...

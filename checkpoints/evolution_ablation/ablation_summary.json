@@ -1,0 +1,8 @@
+{
+  "experiments": 3,
+  "rows": 9,
+  "best_variant_run": "size_penalty_high",
+  "best_variant_fitness": 3.7826377195594785,
+  "strongest_improvement_run": "size_penalty_high",
+  "strongest_improvement_delta": -0.18171197775985748
+}
